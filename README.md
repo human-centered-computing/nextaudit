@@ -2,9 +2,27 @@
 
 **NextLife module.**
 
+**Read in:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![NextAudit: Independent evidence verification](assets/module-cover.webp)
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+## Role in NextLife
+
+Independently checks evidence and exact revisions; it does not decide approvals.
+
+### Scope and safeguards
+
+Checks the relevant version and supporting evidence independently of the author. Missing or stale evidence must not be treated as verified.
+
+## Related modules
+
+- [NextLog](https://github.com/human-centered-computing/nextlog/blob/main/README.md) · Records authorized operational and security events. A log does not prove human benefit.
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.md) · Assesses benefits and harms to people using feedback and other evidence.
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.md) · Reports approved findings while protecting private details.
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · Specialized support built on NextAI; it organizes evidence and flags gaps or contradictions. It does not decide.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.md) · Authorized people set ethical rules and decide project approvals within their mandate. NextApproval records their decisions.
+
+## Existing documentation
 
 > This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
 >

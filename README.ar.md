@@ -1,6 +1,32 @@
 # NextAudit
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+**وحدة NextLife.**
+
+**اختر اللغة:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextAudit · وحدة NextLife](assets/module-cover.webp)
+
+## الدور في NextLife
+
+يدقّق بصورة مستقلة في الأدلة والإصدارات المعنية، ولا يتخذ قرارات الموافقة.
+
+### النطاق وتدابير الحماية
+
+يفحص الإصدار المعني والأدلة الداعمة بصورة مستقلة عن مُعدّ العمل. ولا تُعامل الأدلة الناقصة أو القديمة على أنها مؤكدة.
+
+![NextAudit · مخطط علاقات الوحدة](assets/module-relationships.shared.svg)
+
+*يعرض المخطط علاقات التصميم، ولا يثبت وجود تكامل تشغيلي.*
+
+## الوحدات ذات الصلة
+
+- [NextLog](https://github.com/human-centered-computing/nextlog/blob/main/README.ar.md) · يسجل الأحداث التشغيلية والأمنية المصرّح بها. والسجل ليس دليلًا على تحقق منفعة للناس.
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.ar.md) · يقيّم المنافع والأضرار التي تلحق بالناس استنادًا إلى الملاحظات والأدلة الأخرى.
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.ar.md) · يعرض النتائج المعتمدة مع حماية التفاصيل الخاصة.
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ar.md) · دعم متخصص مبني على NextAI ينظم الأدلة وينبّه إلى الثغرات أو التناقضات. لا يتخذ القرارات.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.ar.md) · يضع أشخاص مخوّلون القواعد الأخلاقية ويبتّون في الموافقة على المشاريع ضمن نطاق صلاحياتهم، ويسجل NextApproval قراراتهم.
+
+## الوثائق الحالية
 
 > تم إعداد هذا المستودع الخاص استنادًا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
 >

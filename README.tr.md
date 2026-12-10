@@ -2,9 +2,27 @@
 
 **NextLife modülü.**
 
+**Dil seçimi:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![NextAudit: Bağımsız kanıt doğrulama](assets/module-cover.webp)
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+## NextLife’taki görevi
+
+Kanıtı ve ilgili sürümü bağımsız olarak doğrular; onay kararı vermez.
+
+### Kapsam ve güvenceler
+
+İlgili sürümü ve dayanakları, işi hazırlayan taraftan bağımsız olarak inceler. Eksik veya güncelliğini yitirmiş kanıtı doğrulanmış saymaz.
+
+## İlgili modüller
+
+- [NextLog](https://github.com/human-centered-computing/nextlog/blob/main/README.tr.md) · İzin verilen işlem ve güvenlik olaylarını kaydeder. Kayıt, tek başına insan faydasının kanıtı değildir.
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.tr.md) · Geri bildirim ve diğer kanıtlarla insanlara sağlanan faydayı ve olası zararları değerlendirir.
+- [NextReport](https://github.com/human-centered-computing/nextreport/blob/main/README.tr.md) · Paylaşımı onaylanmış bulguları, özel ayrıntıları koruyarak raporlar.
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.tr.md) · NextAI üzerine kurulan uzman destek modülüdür. Kanıtları düzenler, eksikleri ve çelişkileri işaretler; karar vermez.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.tr.md) · Yetkili kurul üyeleri etik kuralları belirler ve yetkileri kapsamındaki projeler hakkında onay kararı verir. NextApproval bu kararları kaydeder.
+
+## Mevcut dokümantasyon
 
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
 >
