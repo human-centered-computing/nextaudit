@@ -1,5 +1,7 @@
 # NextAudit
 
+![Next Audit: Independent evidence verification](assets/module-cover.webp)
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
@@ -7,6 +9,10 @@
 > [Source specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAudit/README.md) · [Planning and analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAudit)
 
 > **Localization standard:** English is the canonical and fallback language; German, Turkish and Arabic are selectable translations. See [HCC policy](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## Place in NextLife
+
+![Next Audit: Independent evidence verification. Verified findings.](assets/module-relationships.en.svg)
 
 ## Repository and module dependencies
 

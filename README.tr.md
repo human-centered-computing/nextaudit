@@ -1,5 +1,7 @@
 # NextAudit
 
+![Next Audit: Bağımsız kanıt doğrulama](assets/module-cover.webp)
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
@@ -7,6 +9,10 @@
 > [Kaynak tanım](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAudit/README.tr.md) · [Planlama ve analiz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAudit)
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## NextLife içindeki konumu
+
+![Next Audit: Bağımsız kanıt doğrulama. Doğrulanmış bulgular.](assets/module-relationships.tr.svg)
 
 ## Depo ve modül bağımlılıkları
 
