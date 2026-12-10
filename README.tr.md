@@ -1,6 +1,8 @@
 # NextAudit
 
-![Next Audit: Bağımsız kanıt doğrulama](assets/module-cover.webp)
+**NextLife modülü.**
+
+![NextAudit: Bağımsız kanıt doğrulama](assets/module-cover.webp)
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
@@ -12,7 +14,7 @@
 
 ## NextLife içindeki konumu
 
-![Next Audit: Bağımsız kanıt doğrulama. Doğrulanmış bulgular.](assets/module-relationships.tr.svg)
+![NextAudit: Bağımsız kanıt doğrulama. Doğrulanmış bulgular.](assets/module-relationships.tr.svg)
 
 ## Depo ve modül bağımlılıkları
 

@@ -1,6 +1,8 @@
 # NextAudit
 
-![Next Audit: Independent evidence verification](assets/module-cover.webp)
+**NextLife module.**
+
+![NextAudit: Independent evidence verification](assets/module-cover.webp)
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
@@ -12,7 +14,7 @@
 
 ## Place in NextLife
 
-![Next Audit: Independent evidence verification. Verified findings.](assets/module-relationships.en.svg)
+![NextAudit: Independent evidence verification. Verified findings.](assets/module-relationships.en.svg)
 
 ## Repository and module dependencies
 

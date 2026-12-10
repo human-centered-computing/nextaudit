@@ -1,6 +1,8 @@
 # NextAudit
 
-![Next Audit: Unabhängige Belegprüfung](assets/module-cover.webp)
+**NextLife-Modul.**
+
+![NextAudit: Unabhängige Belegprüfung](assets/module-cover.webp)
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
@@ -12,7 +14,7 @@
 
 ## Rolle in NextLife
 
-![Next Audit: Unabhängige Belegprüfung. Verifizierte Befunde.](assets/module-relationships.de.svg)
+![NextAudit: Unabhängige Belegprüfung. Verifizierte Befunde.](assets/module-relationships.de.svg)
 
 ## Repository und Modulabhängigkeiten
 
