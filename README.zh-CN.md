@@ -2,6 +2,8 @@
 
 # NextAudit
 
+[工作流程与验收检查（英文）](docs/WORKFLOW.md)
+
 **NextLife 模块.**
 
 ![NextAudit · NextLife 模块](assets/module-cover.webp)

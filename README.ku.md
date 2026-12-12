@@ -2,6 +2,8 @@
 
 # NextAudit
 
+[Herikîna kar û kontrolên pejirandinê (Îngilîzî)](docs/WORKFLOW.md)
+
 **Modûla NextLife.**
 
 ![NextAudit · Modûla NextLife](assets/module-cover.webp)

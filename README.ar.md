@@ -2,6 +2,8 @@
 
 # NextAudit
 
+[سير العمل ومعايير القبول (بالإنجليزية)](docs/WORKFLOW.md)
+
 **وحدة NextLife.**
 
 ![NextAudit · وحدة NextLife](assets/module-cover.webp)
@@ -28,7 +30,7 @@
 
 ## الوثائق الحالية
 
-> تم إعداد هذا المستودع الخاص استنادًا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
+> يستند مستودع التوثيق العام هذا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
 >
 > [المواصفات المصدرية](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAudit/README.ar.md) · [التخطيط والتحليل](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAudit)
 
