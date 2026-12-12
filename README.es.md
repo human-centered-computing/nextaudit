@@ -2,6 +2,8 @@
 
 # NextAudit
 
+[Flujo de trabajo y criterios de aceptación (inglés)](docs/WORKFLOW.md)
+
 **Módulo de NextLife.**
 
 ![NextAudit · Módulo de NextLife](assets/module-cover.webp)

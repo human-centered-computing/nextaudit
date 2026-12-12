@@ -2,6 +2,8 @@
 
 # NextAudit
 
+[İş akışı ve kabul kontrolleri](docs/WORKFLOW.tr.md)
+
 **NextLife modülü.**
 
 ![NextAudit: Bağımsız kanıt doğrulama](assets/module-cover.webp)
@@ -24,7 +26,7 @@ Kanıtı ve ilgili sürümü bağımsız olarak doğrular; onay kararı vermez.
 
 ## Mevcut dokümantasyon
 
-> Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
+> Bu herkese açık belge deposu Framework tanımına dayanır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
 >
 > [Kaynak tanım](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAudit/README.tr.md) · [Planlama ve analiz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextAudit)
 

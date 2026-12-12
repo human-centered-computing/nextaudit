@@ -2,6 +2,8 @@
 
 # NextAudit
 
+[ワークフローと受入確認（英語）](docs/WORKFLOW.md)
+
 **NextLifeモジュール.**
 
 ![NextAudit · NextLifeモジュール](assets/module-cover.webp)
